@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dragon Snake Jungle</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- 🌿 START SCREEN -->
+<div id="menu">
+  <div class="title">🐉 Dragon Snake</div>
+  <div class="subtitle">A Living Jungle Adventure</div>
+  <button id="startBtn">Start Game</button>
+  <div class="credits">Created by Nialish Butt</div>
+</div>
+
+<!-- 🎮 HUD -->
+<div class="hud">
+  <div>Score: <span id="score">0</span></div>
+  <div>High Score: <span id="highScore">0</span></div>
+  <button id="soundBtn">🔊</button>
+</div>
+
+<!-- 🎮 GAME -->
+<canvas id="game"></canvas>
+
+<!-- 📱 CONTROLS -->
+<div class="controls">
+  <button onclick="setDir('up')">⬆</button>
+  <div>
+    <button onclick="setDir('left')">⬅</button>
+    <button onclick="setDir('right')">➡</button>
+  </div>
+  <button onclick="setDir('down')">⬇</button>
+</div>
+
+<!-- 💀 GAME OVER -->
+<div id="gameOver">
+  <div class="bigText">Game Over</div>
+  <div id="finalScore"></div>
+  <div id="finalHigh"></div>
+
+  <button id="restartBtn">Restart</button>
+  <button id="menuBtn">Main Menu</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
